@@ -1,0 +1,1190 @@
+[
+  {
+    "name": "BC Assessment Authority",
+    "slug": "BC_Assessment_Authority",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 7,
+    "sites": 28
+  },
+  {
+    "name": "BC Council for International Education",
+    "slug": "BC_Council_for_International_Education",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 2
+  },
+  {
+    "name": "BC Emergency Health Services",
+    "slug": "BC_Emergency_Health_Services",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 462
+  },
+  {
+    "name": "BC Energy Regulator",
+    "slug": "BC_Energy_Regulator",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 11
+  },
+  {
+    "name": "BC Family Maintenance Agency",
+    "slug": "BC_Family_Maintenance_Agency",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 4
+  },
+  {
+    "name": "BC Financial Services Authority",
+    "slug": "BC_Financial_Services_Authority",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 6
+  },
+  {
+    "name": "BC Games Society",
+    "slug": "BC_Games_Society",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 2
+  },
+  {
+    "name": "BC Housing",
+    "slug": "BC_Housing",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 4,
+    "complexity": 8,
+    "sites": 639
+  },
+  {
+    "name": "BC Hydro",
+    "slug": "BC_Hydro",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 8,
+    "sites": 310
+  },
+  {
+    "name": "BC Innovation Council",
+    "slug": "BC_Innovation_Council",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 3
+  },
+  {
+    "name": "BC Liquor Distribution Branch",
+    "slug": "BC_Liquor_Distribution_Branch",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 8,
+    "sites": 261
+  },
+  {
+    "name": "BC Lottery Corporation",
+    "slug": "BC_Lottery_Corporation",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 5
+  },
+  {
+    "name": "BC Pavilion Corporation",
+    "slug": "BC_Pavilion_Corporation",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 5,
+    "sites": 4
+  },
+  {
+    "name": "BC Transit",
+    "slug": "BC_Transit",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 7,
+    "sites": 35
+  },
+  {
+    "name": "Board of Education School District No. 57",
+    "slug": "Board_of_Education_School_District_No__57",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 58
+  },
+  {
+    "name": "British Columbia Infrastructure Benefits",
+    "slug": "British_Columbia_Infrastructure_Benefits",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 3
+  },
+  {
+    "name": "British Columbia Institute of Technology",
+    "slug": "British_Columbia_Institute_of_Technology",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 8
+  },
+  {
+    "name": "British Columbia Securities Commission",
+    "slug": "British_Columbia_Securities_Commission",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 1
+  },
+  {
+    "name": "Camosun College",
+    "slug": "Camosun_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 30
+  },
+  {
+    "name": "Capilano University",
+    "slug": "Capilano_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 7
+  },
+  {
+    "name": "College of New Caledonia",
+    "slug": "College_of_New_Caledonia",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 12
+  },
+  {
+    "name": "College of the Rockies",
+    "slug": "College_of_the_Rockies",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 28
+  },
+  {
+    "name": "Columbia Basin Trust",
+    "slug": "Columbia_Basin_Trust",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 36
+  },
+  {
+    "name": "Columbia Power Corporation",
+    "slug": "Columbia_Power_Corporation",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 6
+  },
+  {
+    "name": "Community Living British Columbia",
+    "slug": "Community_Living_British_Columbia",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 87
+  },
+  {
+    "name": "Core Government",
+    "slug": "Core_Government",
+    "sector": "Core Government",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 39
+  },
+  {
+    "name": "Destination BC",
+    "slug": "Destination_BC",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 3
+  },
+  {
+    "name": "Douglas College",
+    "slug": "Douglas_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 20
+  },
+  {
+    "name": "Emily Carr University of Art and Design",
+    "slug": "Emily_Carr_University_of_Art_and_Design",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 6
+  },
+  {
+    "name": "First People's Cultural Council",
+    "slug": "First_People_s_Cultural_Council",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 3
+  },
+  {
+    "name": "Forest Enhancement Society of BC",
+    "slug": "Forest_Enhancement_Society_of_BC",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 4
+  },
+  {
+    "name": "Forestry Innovation Investment",
+    "slug": "Forestry_Innovation_Investment",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 14
+  },
+  {
+    "name": "Fraser Health Authority",
+    "slug": "Fraser_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 161
+  },
+  {
+    "name": "InBC Investment Corp",
+    "slug": "InBC_Investment_Corp",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 1
+  },
+  {
+    "name": "Infrastructure BC Inc.",
+    "slug": "Infrastructure_BC_Inc",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 3
+  },
+  {
+    "name": "Innovate BC",
+    "slug": "Innovate_BC",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 2,
+    "sites": 2
+  },
+  {
+    "name": "Insurance Corporation of BC",
+    "slug": "Insurance_Corporation_of_BC",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 3,
+    "complexity": 8,
+    "sites": 102
+  },
+  {
+    "name": "Interior Health Authority",
+    "slug": "Interior_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 4,
+    "complexity": 8,
+    "sites": 234
+  },
+  {
+    "name": "Justice Institute of BC",
+    "slug": "Justice_Institute_of_BC",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 21
+  },
+  {
+    "name": "Knowledge Network Corporation",
+    "slug": "Knowledge_Network_Corporation",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 2
+  },
+  {
+    "name": "Kwantlen Polytechnic University",
+    "slug": "Kwantlen_Polytechnic_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 9
+  },
+  {
+    "name": "Langara College",
+    "slug": "Langara_College",
+    "sector": "Post-Secondary",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 4
+  },
+  {
+    "name": "Legal Services Society",
+    "slug": "Legal_Services_Society",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 9
+  },
+  {
+    "name": "Louis Brier Home & Hospital",
+    "slug": "Louis_Brier_Home___Hospital",
+    "sector": "Health Authority",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 4
+  },
+  {
+    "name": "Menno Hospital",
+    "slug": "Menno_Hospital",
+    "sector": "Health Authority",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 3
+  },
+  {
+    "name": "Mount St. Mary Hospital",
+    "slug": "Mount_St__Mary_Hospital",
+    "sector": "Health Authority",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 3
+  },
+  {
+    "name": "Nicola Valley Institute of Technology",
+    "slug": "Nicola_Valley_Institute_of_Technology",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 7
+  },
+  {
+    "name": "Nisga'a Valley Health Authority",
+    "slug": "Nisga_a_Valley_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 12
+  },
+  {
+    "name": "North Island College",
+    "slug": "North_Island_College",
+    "sector": "Post-Secondary",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 12
+  },
+  {
+    "name": "Northern Health Authority",
+    "slug": "Northern_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 119
+  },
+  {
+    "name": "Northern Lights College",
+    "slug": "Northern_Lights_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 20
+  },
+  {
+    "name": "Northwest Community College",
+    "slug": "Northwest_Community_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 12
+  },
+  {
+    "name": "Okanagan College",
+    "slug": "Okanagan_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 20
+  },
+  {
+    "name": "Providence Health Care",
+    "slug": "Providence_Health_Care",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 33
+  },
+  {
+    "name": "Provincial Health Services Authority",
+    "slug": "Provincial_Health_Services_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 127
+  },
+  {
+    "name": "Real Estate Council of BC",
+    "slug": "Real_Estate_Council_of_BC",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 1
+  },
+  {
+    "name": "Real Estate Foundation",
+    "slug": "Real_Estate_Foundation",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 1
+  },
+  {
+    "name": "Royal BC Museum",
+    "slug": "Royal_BC_Museum",
+    "sector": "Crown Corporation",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 4,
+    "sites": 4
+  },
+  {
+    "name": "Royal Roads University",
+    "slug": "Royal_Roads_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 29
+  },
+  {
+    "name": "School District 05 - Southeast Kootenay",
+    "slug": "School_District_05_Southeast_Kootenay",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 4
+  },
+  {
+    "name": "School District 06 - Rocky Mountain",
+    "slug": "School_District_06_Rocky_Mountain",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 6
+  },
+  {
+    "name": "School District 08 - Kootenay Lake",
+    "slug": "School_District_08_Kootenay_Lake",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 40
+  },
+  {
+    "name": "School District 10 - Arrow Lakes (Nakusp)",
+    "slug": "School_District_10_Arrow_Lakes__Nakusp",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 9
+  },
+  {
+    "name": "School District 19 - Revelstoke",
+    "slug": "School_District_19_Revelstoke",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 28
+  },
+  {
+    "name": "School District 20 - Kootenay-Columbia",
+    "slug": "School_District_20_Kootenay_Columbia",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 20
+  },
+  {
+    "name": "School District 22 - Vernon",
+    "slug": "School_District_22_Vernon",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 31
+  },
+  {
+    "name": "School District 23 - Central Okanagan (Kelowna)",
+    "slug": "School_District_23_Central_Okanagan__Kelowna",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 64
+  },
+  {
+    "name": "School District 28 - Quesnel School",
+    "slug": "School_District_28_Quesnel_School",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 22
+  },
+  {
+    "name": "School District 33 - Chilliwack",
+    "slug": "School_District_33_Chilliwack",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 39
+  },
+  {
+    "name": "School District 34 - Abbotsford",
+    "slug": "School_District_34_Abbotsford",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 56
+  },
+  {
+    "name": "School District 35 - Langley",
+    "slug": "School_District_35_Langley",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 54
+  },
+  {
+    "name": "School District 36 - Surrey",
+    "slug": "School_District_36_Surrey",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 3,
+    "complexity": 8,
+    "sites": 200
+  },
+  {
+    "name": "School District 37 - Delta",
+    "slug": "School_District_37_Delta",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 52
+  },
+  {
+    "name": "School District 38 - Richmond",
+    "slug": "School_District_38_Richmond",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 7,
+    "sites": 93
+  },
+  {
+    "name": "School District 39 - Vancouver",
+    "slug": "School_District_39_Vancouver",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 127
+  },
+  {
+    "name": "School District 40 - New Westminster",
+    "slug": "School_District_40_New_Westminster",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 24
+  },
+  {
+    "name": "School District 41 - Burnaby",
+    "slug": "School_District_41_Burnaby",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 56
+  },
+  {
+    "name": "School District 43 - Coquitlam",
+    "slug": "School_District_43_Coquitlam",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 84
+  },
+  {
+    "name": "School District 45 - West Vancouver",
+    "slug": "School_District_45_West_Vancouver",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 47
+  },
+  {
+    "name": "School District 46 - Sunshine Coast",
+    "slug": "School_District_46_Sunshine_Coast",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 28
+  },
+  {
+    "name": "School District 47 - Powell River",
+    "slug": "School_District_47_Powell_River",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 7
+  },
+  {
+    "name": "School District 48 - Sea to Sky",
+    "slug": "School_District_48_Sea_to_Sky",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 25
+  },
+  {
+    "name": "School District 49 - Central Coast",
+    "slug": "School_District_49_Central_Coast",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 13
+  },
+  {
+    "name": "School District 50 - Haida Gwaii",
+    "slug": "School_District_50_Haida_Gwaii",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 21
+  },
+  {
+    "name": "School District 51 - Boundary",
+    "slug": "School_District_51_Boundary",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 21
+  },
+  {
+    "name": "School District 52 - Prince Rupert",
+    "slug": "School_District_52_Prince_Rupert",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 36
+  },
+  {
+    "name": "School District 53 - Okanagan Similkameen",
+    "slug": "School_District_53_Okanagan_Similkameen",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 18
+  },
+  {
+    "name": "School District 54 - Bulkley Valley",
+    "slug": "School_District_54_Bulkley_Valley",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 19
+  },
+  {
+    "name": "School District 58 - Nicola-Similkameen",
+    "slug": "School_District_58_Nicola_Similkameen",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 22
+  },
+  {
+    "name": "School District 59 - Peace River South (Dawson Creek)",
+    "slug": "School_District_59_Peace_River_South__Dawson_Creek",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 25
+  },
+  {
+    "name": "School District 60 - Peace River North (Fort St.John)",
+    "slug": "School_District_60_Peace_River_North__Fort_St_John",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 40
+  },
+  {
+    "name": "School District 61 - Greater Victoria",
+    "slug": "School_District_61_Greater_Victoria",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 61
+  },
+  {
+    "name": "School District 62 - Sooke",
+    "slug": "School_District_62_Sooke",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 36
+  },
+  {
+    "name": "School District 63 - Saanich",
+    "slug": "School_District_63_Saanich",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 26
+  },
+  {
+    "name": "School District 64 - Gulf Islands",
+    "slug": "School_District_64_Gulf_Islands",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 24
+  },
+  {
+    "name": "School District 67 - Okanagan Skaha (Penticton)",
+    "slug": "School_District_67_Okanagan_Skaha__Penticton",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 31
+  },
+  {
+    "name": "School District 68 - Nanaimo-Ladysmith",
+    "slug": "School_District_68_Nanaimo_Ladysmith",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 55
+  },
+  {
+    "name": "School District 69 - Qualicum",
+    "slug": "School_District_69_Qualicum",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 25
+  },
+  {
+    "name": "School District 70 - Alberni",
+    "slug": "School_District_70_Alberni",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 83
+  },
+  {
+    "name": "School District 71 - Comox Valley",
+    "slug": "School_District_71_Comox_Valley",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 33
+  },
+  {
+    "name": "School District 72 - Campbell River",
+    "slug": "School_District_72_Campbell_River",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 27
+  },
+  {
+    "name": "School District 73 - Kamloops / Thompson",
+    "slug": "School_District_73_Kamloops___Thompson",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 80
+  },
+  {
+    "name": "School District 74 - Gold Trail",
+    "slug": "School_District_74_Gold_Trail",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 21
+  },
+  {
+    "name": "School District 75 - Mission",
+    "slug": "School_District_75_Mission",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 34
+  },
+  {
+    "name": "School District 78 - Fraser - Cascade",
+    "slug": "School_District_78_Fraser_Cascade",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 16
+  },
+  {
+    "name": "School District 79 - Cowichan Valley",
+    "slug": "School_District_79_Cowichan_Valley",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 119
+  },
+  {
+    "name": "School District 81 - Fort Nelson",
+    "slug": "School_District_81_Fort_Nelson",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 11
+  },
+  {
+    "name": "School District 82 - Coast Mountain",
+    "slug": "School_District_82_Coast_Mountain",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 49
+  },
+  {
+    "name": "School District 83 - North Okanagan-Shuswap",
+    "slug": "School_District_83_North_Okanagan_Shuswap",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 36
+  },
+  {
+    "name": "School District 84 - Vancouver Island West",
+    "slug": "School_District_84_Vancouver_Island_West",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 11
+  },
+  {
+    "name": "School District 85 - Vancouver Island North",
+    "slug": "School_District_85_Vancouver_Island_North",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 23
+  },
+  {
+    "name": "School District 87 - Stikine",
+    "slug": "School_District_87_Stikine",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 14
+  },
+  {
+    "name": "School District 91 - Nechako Lakes",
+    "slug": "School_District_91_Nechako_Lakes",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 30
+  },
+  {
+    "name": "School District 92 - Nisga'a",
+    "slug": "School_District_92_Nisga_a",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 14
+  },
+  {
+    "name": "School District 93 - Conseil Francophone",
+    "slug": "School_District_93_Conseil_Francophone",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 40
+  },
+  {
+    "name": "Selkirk College",
+    "slug": "Selkirk_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 13
+  },
+  {
+    "name": "Simon Fraser University",
+    "slug": "Simon_Fraser_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 29
+  },
+  {
+    "name": "SkilledTradesBC",
+    "slug": "SkilledTradesBC",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 12
+  },
+  {
+    "name": "St. Michael's Centre",
+    "slug": "St__Michael_s_Centre",
+    "sector": "Health Authority",
+    "pattern": "SINGLE_OFFICE",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 3
+  },
+  {
+    "name": "The Board of Education of School District No.27 (Cariboo-Chilcotin)",
+    "slug": "The_Board_of_Education_of_School_District_No_27__Cariboo_Chilcotin",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 45
+  },
+  {
+    "name": "The Board of Education of School District No 44 (North Vancouver)",
+    "slug": "The_Board_of_Education_of_School_District_No_44__North_Vancouver",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 3,
+    "complexity": 6,
+    "sites": 49
+  },
+  {
+    "name": "The Board of Education of School District No. 42 (Maple Ridge \u2013 Pitt Meadows)",
+    "slug": "The_Board_of_Education_of_School_District_No__42__Maple_Ridge___Pitt_Meadows",
+    "sector": "School District",
+    "pattern": "SCHOOL_DISTRICT",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 38
+  },
+  {
+    "name": "Thompson Rivers  University",
+    "slug": "Thompson_Rivers_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 16
+  },
+  {
+    "name": "Transportation Investment Corporation",
+    "slug": "Transportation_Investment_Corporation",
+    "sector": "Crown Corporation",
+    "pattern": "REGIONAL_DISTRIBUTED",
+    "wave": 1,
+    "complexity": 3,
+    "sites": 7
+  },
+  {
+    "name": "University of British Columbia",
+    "slug": "University_of_British_Columbia",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 7,
+    "sites": 142
+  },
+  {
+    "name": "University of Northern British Columbia",
+    "slug": "University_of_Northern_British_Columbia",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 15
+  },
+  {
+    "name": "University of The Fraser Valley",
+    "slug": "University_of_The_Fraser_Valley",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 23
+  },
+  {
+    "name": "University of Victoria",
+    "slug": "University_of_Victoria",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 6,
+    "sites": 40
+  },
+  {
+    "name": "Vancouver Coastal Health Authority",
+    "slug": "Vancouver_Coastal_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 3,
+    "complexity": 7,
+    "sites": 199
+  },
+  {
+    "name": "Vancouver Community College",
+    "slug": "Vancouver_Community_College",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 4,
+    "sites": 3
+  },
+  {
+    "name": "Vancouver Island Health Authority",
+    "slug": "Vancouver_Island_Health_Authority",
+    "sector": "Health Authority",
+    "pattern": "FACILITY_NETWORK",
+    "wave": 2,
+    "complexity": 7,
+    "sites": 201
+  },
+  {
+    "name": "Vancouver Island University",
+    "slug": "Vancouver_Island_University",
+    "sector": "Post-Secondary",
+    "pattern": "CAMPUS_BASED",
+    "wave": 2,
+    "complexity": 5,
+    "sites": 68
+  }
+]

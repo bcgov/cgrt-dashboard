@@ -1,0 +1,3921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BC PSO CGRT Migration Analysis - Configuration Profiles</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>BC PSO CGRT Migration Analysis</h1>
+            <p class="subtitle">Phase 1 Configuration Profiles - February 25, 2026</p>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-value">132</span>
+                    <span class="stat-label">PSOs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">5</span>
+                    <span class="stat-label">Sectors</span>
+                </div>
+                <div class="stat-item">
+                    <a href="users.html" style="text-decoration: none; color: inherit;">
+                        <span class="stat-value" style="color: #e65100;">&#x1F465;</span>
+                        <span class="stat-label">User Analysis</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="filter-bar">
+        <div class="container">
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="search-input">Search</label>
+                    <input type="text" id="search-input" placeholder="Search by PSO name...">
+                </div>
+                <div class="filter-group">
+                    <label for="sector-filter">Sector</label>
+                    <select id="sector-filter">
+                        <option value="">All Sectors</option>
+                        <option value="Core Government">Core Government</option>
+<option value="Crown Corporation">Crown Corporation</option>
+<option value="Health Authority">Health Authority</option>
+<option value="Post-Secondary">Post-Secondary</option>
+<option value="School District">School District</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="pattern-filter">Pattern</label>
+                    <select id="pattern-filter">
+                        <option value="">All Patterns</option>
+                        <option value="CAMPUS_BASED">Campus</option>
+<option value="FACILITY_NETWORK">Facility Network</option>
+<option value="REGIONAL_DISTRIBUTED">Regional</option>
+<option value="SCHOOL_DISTRICT">K-12 Network</option>
+<option value="SINGLE_OFFICE">Single Office</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="complexity-filter">Complexity</label>
+                    <select id="complexity-filter">
+                        <option value="">All Complexities</option>
+                        <option value="low">Low (1-3)</option>
+                        <option value="medium">Medium (4-6)</option>
+                        <option value="high">High (7-10)</option>
+                    </select>
+                </div>
+                <div class="filter-count" id="filter-count">
+                    Showing <strong>132</strong> of <strong>132</strong> PSOs
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="pso-grid">
+                
+    <a href="pso/BC_Assessment_Authority.html" class="pso-card"
+       data-name="bc assessment authority"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>BC Assessment Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>28</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Council_for_International_Education.html" class="pso-card"
+       data-name="bc council for international education"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>BC Council for International Education</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>2</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Emergency_Health_Services.html" class="pso-card"
+       data-name="bc emergency health services"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>BC Emergency Health Services</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>462</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Energy_Regulator.html" class="pso-card"
+       data-name="bc energy regulator"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>BC Energy Regulator</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>11</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Family_Maintenance_Agency.html" class="pso-card"
+       data-name="bc family maintenance agency"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>BC Family Maintenance Agency</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Financial_Services_Authority.html" class="pso-card"
+       data-name="bc financial services authority"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>BC Financial Services Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>6</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Games_Society.html" class="pso-card"
+       data-name="bc games society"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>BC Games Society</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>2</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Housing.html" class="pso-card"
+       data-name="bc housing"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="4"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>BC Housing</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>639</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Hydro.html" class="pso-card"
+       data-name="bc hydro"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>BC Hydro</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>310</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Innovation_Council.html" class="pso-card"
+       data-name="bc innovation council"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>BC Innovation Council</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Liquor_Distribution_Branch.html" class="pso-card"
+       data-name="bc liquor distribution branch"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>BC Liquor Distribution Branch</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>261</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Lottery_Corporation.html" class="pso-card"
+       data-name="bc lottery corporation"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>BC Lottery Corporation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>5</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Pavilion_Corporation.html" class="pso-card"
+       data-name="bc pavilion corporation"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>BC Pavilion Corporation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/BC_Transit.html" class="pso-card"
+       data-name="bc transit"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>BC Transit</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>35</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Board_of_Education_School_District_No__57.html" class="pso-card"
+       data-name="board of education school district no. 57"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Board of Education School District No. 57</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>58</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/British_Columbia_Infrastructure_Benefits.html" class="pso-card"
+       data-name="british columbia infrastructure benefits"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>British Columbia Infrastructure Benefits</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/British_Columbia_Institute_of_Technology.html" class="pso-card"
+       data-name="british columbia institute of technology"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>British Columbia Institute of Technology</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>8</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/British_Columbia_Securities_Commission.html" class="pso-card"
+       data-name="british columbia securities commission"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>British Columbia Securities Commission</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>1</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Camosun_College.html" class="pso-card"
+       data-name="camosun college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Camosun College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>30</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Capilano_University.html" class="pso-card"
+       data-name="capilano university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Capilano University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>7</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/College_of_New_Caledonia.html" class="pso-card"
+       data-name="college of new caledonia"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>College of New Caledonia</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>12</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/College_of_the_Rockies.html" class="pso-card"
+       data-name="college of the rockies"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>College of the Rockies</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>28</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Columbia_Basin_Trust.html" class="pso-card"
+       data-name="columbia basin trust"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Columbia Basin Trust</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>36</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Columbia_Power_Corporation.html" class="pso-card"
+       data-name="columbia power corporation"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Columbia Power Corporation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>6</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Community_Living_British_Columbia.html" class="pso-card"
+       data-name="community living british columbia"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Community Living British Columbia</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>87</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Core_Government.html" class="pso-card"
+       data-name="core government"
+       data-sector="Core Government"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Core Government</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-coregovt">Core Government</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>39</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Destination_BC.html" class="pso-card"
+       data-name="destination bc"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Destination BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Douglas_College.html" class="pso-card"
+       data-name="douglas college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Douglas College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>20</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Emily_Carr_University_of_Art_and_Design.html" class="pso-card"
+       data-name="emily carr university of art and design"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Emily Carr University of Art and Design</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>6</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/First_People_s_Cultural_Council.html" class="pso-card"
+       data-name="first people&#x27;s cultural council"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>First People&#x27;s Cultural Council</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Forest_Enhancement_Society_of_BC.html" class="pso-card"
+       data-name="forest enhancement society of bc"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Forest Enhancement Society of BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Forestry_Innovation_Investment.html" class="pso-card"
+       data-name="forestry innovation investment"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Forestry Innovation Investment</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>14</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Fraser_Health_Authority.html" class="pso-card"
+       data-name="fraser health authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Fraser Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>161</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/InBC_Investment_Corp.html" class="pso-card"
+       data-name="inbc investment corp"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>InBC Investment Corp</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>1</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Infrastructure_BC_Inc.html" class="pso-card"
+       data-name="infrastructure bc inc."
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Infrastructure BC Inc.</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Innovate_BC.html" class="pso-card"
+       data-name="innovate bc"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="2">
+        <div class="pso-card-header">
+            <h3>Innovate BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>2</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>2/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 20%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Insurance_Corporation_of_BC.html" class="pso-card"
+       data-name="insurance corporation of bc"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="3"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>Insurance Corporation of BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>102</strong> sites</span>
+            <span class="pso-card-stat"><strong>5</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Interior_Health_Authority.html" class="pso-card"
+       data-name="interior health authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="4"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>Interior Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>234</strong> sites</span>
+            <span class="pso-card-stat"><strong>5</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Justice_Institute_of_BC.html" class="pso-card"
+       data-name="justice institute of bc"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Justice Institute of BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>21</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Knowledge_Network_Corporation.html" class="pso-card"
+       data-name="knowledge network corporation"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Knowledge Network Corporation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>2</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Kwantlen_Polytechnic_University.html" class="pso-card"
+       data-name="kwantlen polytechnic university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Kwantlen Polytechnic University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>9</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Langara_College.html" class="pso-card"
+       data-name="langara college"
+       data-sector="Post-Secondary"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Langara College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Legal_Services_Society.html" class="pso-card"
+       data-name="legal services society"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Legal Services Society</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>9</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Louis_Brier_Home___Hospital.html" class="pso-card"
+       data-name="louis brier home &amp; hospital"
+       data-sector="Health Authority"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Louis Brier Home &amp; Hospital</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Menno_Hospital.html" class="pso-card"
+       data-name="menno hospital"
+       data-sector="Health Authority"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Menno Hospital</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Mount_St__Mary_Hospital.html" class="pso-card"
+       data-name="mount st. mary hospital"
+       data-sector="Health Authority"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Mount St. Mary Hospital</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Nicola_Valley_Institute_of_Technology.html" class="pso-card"
+       data-name="nicola valley institute of technology"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Nicola Valley Institute of Technology</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>7</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Nisga_a_Valley_Health_Authority.html" class="pso-card"
+       data-name="nisga&#x27;a valley health authority"
+       data-sector="Health Authority"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Nisga&#x27;a Valley Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>12</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/North_Island_College.html" class="pso-card"
+       data-name="north island college"
+       data-sector="Post-Secondary"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>North Island College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>12</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Northern_Health_Authority.html" class="pso-card"
+       data-name="northern health authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Northern Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>119</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Northern_Lights_College.html" class="pso-card"
+       data-name="northern lights college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Northern Lights College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>20</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Northwest_Community_College.html" class="pso-card"
+       data-name="northwest community college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Northwest Community College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>12</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Okanagan_College.html" class="pso-card"
+       data-name="okanagan college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Okanagan College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>20</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Providence_Health_Care.html" class="pso-card"
+       data-name="providence health care"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Providence Health Care</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>33</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Provincial_Health_Services_Authority.html" class="pso-card"
+       data-name="provincial health services authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Provincial Health Services Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>127</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Real_Estate_Council_of_BC.html" class="pso-card"
+       data-name="real estate council of bc"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Real Estate Council of BC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>1</strong> sites</span>
+            <span class="pso-card-stat"><strong>1</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Real_Estate_Foundation.html" class="pso-card"
+       data-name="real estate foundation"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Real Estate Foundation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>1</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Royal_BC_Museum.html" class="pso-card"
+       data-name="royal bc museum"
+       data-sector="Crown Corporation"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Royal BC Museum</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Royal_Roads_University.html" class="pso-card"
+       data-name="royal roads university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Royal Roads University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>29</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_05_Southeast_Kootenay.html" class="pso-card"
+       data-name="school district 05 - southeast kootenay"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 05 - Southeast Kootenay</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>4</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_06_Rocky_Mountain.html" class="pso-card"
+       data-name="school district 06 - rocky mountain"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 06 - Rocky Mountain</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>6</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_08_Kootenay_Lake.html" class="pso-card"
+       data-name="school district 08 - kootenay lake"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 08 - Kootenay Lake</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>40</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_10_Arrow_Lakes__Nakusp.html" class="pso-card"
+       data-name="school district 10 - arrow lakes (nakusp)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 10 - Arrow Lakes (Nakusp)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>9</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_19_Revelstoke.html" class="pso-card"
+       data-name="school district 19 - revelstoke"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 19 - Revelstoke</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>28</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_20_Kootenay_Columbia.html" class="pso-card"
+       data-name="school district 20 - kootenay-columbia"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 20 - Kootenay-Columbia</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>20</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_22_Vernon.html" class="pso-card"
+       data-name="school district 22 - vernon"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 22 - Vernon</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>31</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_23_Central_Okanagan__Kelowna.html" class="pso-card"
+       data-name="school district 23 - central okanagan (kelowna)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 23 - Central Okanagan (Kelowna)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>64</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_28_Quesnel_School.html" class="pso-card"
+       data-name="school district 28 - quesnel school"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 28 - Quesnel School</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>22</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_33_Chilliwack.html" class="pso-card"
+       data-name="school district 33 - chilliwack"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 33 - Chilliwack</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>39</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_34_Abbotsford.html" class="pso-card"
+       data-name="school district 34 - abbotsford"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 34 - Abbotsford</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>56</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_35_Langley.html" class="pso-card"
+       data-name="school district 35 - langley"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 35 - Langley</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>54</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_36_Surrey.html" class="pso-card"
+       data-name="school district 36 - surrey"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="3"
+       data-complexity="8">
+        <div class="pso-card-header">
+            <h3>School District 36 - Surrey</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>200</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>8/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 80%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_37_Delta.html" class="pso-card"
+       data-name="school district 37 - delta"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 37 - Delta</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>52</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_38_Richmond.html" class="pso-card"
+       data-name="school district 38 - richmond"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>School District 38 - Richmond</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>93</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_39_Vancouver.html" class="pso-card"
+       data-name="school district 39 - vancouver"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 39 - Vancouver</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>127</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_40_New_Westminster.html" class="pso-card"
+       data-name="school district 40 - new westminster"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 40 - New Westminster</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>24</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_41_Burnaby.html" class="pso-card"
+       data-name="school district 41 - burnaby"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 41 - Burnaby</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>56</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_43_Coquitlam.html" class="pso-card"
+       data-name="school district 43 - coquitlam"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 43 - Coquitlam</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>84</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_45_West_Vancouver.html" class="pso-card"
+       data-name="school district 45 - west vancouver"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 45 - West Vancouver</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>47</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_46_Sunshine_Coast.html" class="pso-card"
+       data-name="school district 46 - sunshine coast"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 46 - Sunshine Coast</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>28</strong> sites</span>
+            <span class="pso-card-stat"><strong>5</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_47_Powell_River.html" class="pso-card"
+       data-name="school district 47 - powell river"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 47 - Powell River</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>7</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_48_Sea_to_Sky.html" class="pso-card"
+       data-name="school district 48 - sea to sky"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 48 - Sea to Sky</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>25</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_49_Central_Coast.html" class="pso-card"
+       data-name="school district 49 - central coast"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 49 - Central Coast</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>13</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_50_Haida_Gwaii.html" class="pso-card"
+       data-name="school district 50 - haida gwaii"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 50 - Haida Gwaii</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>21</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_51_Boundary.html" class="pso-card"
+       data-name="school district 51 - boundary"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 51 - Boundary</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>21</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_52_Prince_Rupert.html" class="pso-card"
+       data-name="school district 52 - prince rupert"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 52 - Prince Rupert</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>36</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_53_Okanagan_Similkameen.html" class="pso-card"
+       data-name="school district 53 - okanagan similkameen"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>School District 53 - Okanagan Similkameen</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>18</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_54_Bulkley_Valley.html" class="pso-card"
+       data-name="school district 54 - bulkley valley"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>School District 54 - Bulkley Valley</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>19</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_58_Nicola_Similkameen.html" class="pso-card"
+       data-name="school district 58 - nicola-similkameen"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 58 - Nicola-Similkameen</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>22</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_59_Peace_River_South__Dawson_Creek.html" class="pso-card"
+       data-name="school district 59 - peace river south (dawson creek)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 59 - Peace River South (Dawson Creek)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>25</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_60_Peace_River_North__Fort_St_John.html" class="pso-card"
+       data-name="school district 60 - peace river north (fort st.john)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 60 - Peace River North (Fort St.John)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>40</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_61_Greater_Victoria.html" class="pso-card"
+       data-name="school district 61 - greater victoria"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 61 - Greater Victoria</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>61</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_62_Sooke.html" class="pso-card"
+       data-name="school district 62 - sooke"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 62 - Sooke</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>36</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_63_Saanich.html" class="pso-card"
+       data-name="school district 63 - saanich"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 63 - Saanich</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>26</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_64_Gulf_Islands.html" class="pso-card"
+       data-name="school district 64 - gulf islands"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 64 - Gulf Islands</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>24</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_67_Okanagan_Skaha__Penticton.html" class="pso-card"
+       data-name="school district 67 - okanagan skaha (penticton)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 67 - Okanagan Skaha (Penticton)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>31</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_68_Nanaimo_Ladysmith.html" class="pso-card"
+       data-name="school district 68 - nanaimo-ladysmith"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 68 - Nanaimo-Ladysmith</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>55</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_69_Qualicum.html" class="pso-card"
+       data-name="school district 69 - qualicum"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 69 - Qualicum</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>25</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_70_Alberni.html" class="pso-card"
+       data-name="school district 70 - alberni"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 70 - Alberni</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>83</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_71_Comox_Valley.html" class="pso-card"
+       data-name="school district 71 - comox valley"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 71 - Comox Valley</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>33</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_72_Campbell_River.html" class="pso-card"
+       data-name="school district 72 - campbell river"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 72 - Campbell River</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>27</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_73_Kamloops___Thompson.html" class="pso-card"
+       data-name="school district 73 - kamloops / thompson"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 73 - Kamloops / Thompson</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>80</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_74_Gold_Trail.html" class="pso-card"
+       data-name="school district 74 - gold trail"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 74 - Gold Trail</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>21</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_75_Mission.html" class="pso-card"
+       data-name="school district 75 - mission"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 75 - Mission</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>34</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_78_Fraser_Cascade.html" class="pso-card"
+       data-name="school district 78 - fraser - cascade"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 78 - Fraser - Cascade</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>16</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_79_Cowichan_Valley.html" class="pso-card"
+       data-name="school district 79 - cowichan valley"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>School District 79 - Cowichan Valley</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>119</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_81_Fort_Nelson.html" class="pso-card"
+       data-name="school district 81 - fort nelson"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 81 - Fort Nelson</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>11</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_82_Coast_Mountain.html" class="pso-card"
+       data-name="school district 82 - coast mountain"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 82 - Coast Mountain</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>49</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_83_North_Okanagan_Shuswap.html" class="pso-card"
+       data-name="school district 83 - north okanagan-shuswap"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 83 - North Okanagan-Shuswap</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>36</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_84_Vancouver_Island_West.html" class="pso-card"
+       data-name="school district 84 - vancouver island west"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 84 - Vancouver Island West</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>11</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_85_Vancouver_Island_North.html" class="pso-card"
+       data-name="school district 85 - vancouver island north"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 85 - Vancouver Island North</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>23</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_87_Stikine.html" class="pso-card"
+       data-name="school district 87 - stikine"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 87 - Stikine</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>14</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_91_Nechako_Lakes.html" class="pso-card"
+       data-name="school district 91 - nechako lakes"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>School District 91 - Nechako Lakes</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>30</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_92_Nisga_a.html" class="pso-card"
+       data-name="school district 92 - nisga&#x27;a"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 92 - Nisga&#x27;a</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>14</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/School_District_93_Conseil_Francophone.html" class="pso-card"
+       data-name="school district 93 - conseil francophone"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>School District 93 - Conseil Francophone</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>40</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Selkirk_College.html" class="pso-card"
+       data-name="selkirk college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Selkirk College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>13</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Simon_Fraser_University.html" class="pso-card"
+       data-name="simon fraser university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>Simon Fraser University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>29</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/SkilledTradesBC.html" class="pso-card"
+       data-name="skilledtradesbc"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>SkilledTradesBC</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>12</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/St__Michael_s_Centre.html" class="pso-card"
+       data-name="st. michael&#x27;s centre"
+       data-sector="Health Authority"
+       data-pattern="SINGLE_OFFICE"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>St. Michael&#x27;s Centre</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-SINGLE_OFFICE">Single Office</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/The_Board_of_Education_of_School_District_No_27__Cariboo_Chilcotin.html" class="pso-card"
+       data-name="the board of education of school district no.27 (cariboo-chilcotin)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>The Board of Education of School District No.27 (Cariboo-Chilcotin)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>45</strong> sites</span>
+            <span class="pso-card-stat"><strong>5</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/The_Board_of_Education_of_School_District_No_44__North_Vancouver.html" class="pso-card"
+       data-name="the board of education of school district no 44 (north vancouver)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="3"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>The Board of Education of School District No 44 (North Vancouver)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>49</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/The_Board_of_Education_of_School_District_No__42__Maple_Ridge___Pitt_Meadows.html" class="pso-card"
+       data-name="the board of education of school district no. 42 (maple ridge – pitt meadows)"
+       data-sector="School District"
+       data-pattern="SCHOOL_DISTRICT"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>The Board of Education of School District No. 42 (Maple Ridge – Pitt Meadows)</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-school">School District</span>
+            <span class="pattern-badge pattern-SCHOOL_DISTRICT">K-12 Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>38</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Thompson_Rivers_University.html" class="pso-card"
+       data-name="thompson rivers  university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Thompson Rivers  University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>16</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Transportation_Investment_Corporation.html" class="pso-card"
+       data-name="transportation investment corporation"
+       data-sector="Crown Corporation"
+       data-pattern="REGIONAL_DISTRIBUTED"
+       data-wave="1"
+       data-complexity="3">
+        <div class="pso-card-header">
+            <h3>Transportation Investment Corporation</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-crown">Crown Corporation</span>
+            <span class="pattern-badge pattern-REGIONAL_DISTRIBUTED">Regional</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>7</strong> sites</span>
+            <span class="pso-card-stat"><strong>2</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>3/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-low" style="width: 30%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/University_of_British_Columbia.html" class="pso-card"
+       data-name="university of british columbia"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>University of British Columbia</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>142</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/University_of_Northern_British_Columbia.html" class="pso-card"
+       data-name="university of northern british columbia"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>University of Northern British Columbia</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>15</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/University_of_The_Fraser_Valley.html" class="pso-card"
+       data-name="university of the fraser valley"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>University of The Fraser Valley</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>23</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/University_of_Victoria.html" class="pso-card"
+       data-name="university of victoria"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="6">
+        <div class="pso-card-header">
+            <h3>University of Victoria</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>40</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>6/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 60%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Vancouver_Coastal_Health_Authority.html" class="pso-card"
+       data-name="vancouver coastal health authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="3"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>Vancouver Coastal Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>199</strong> sites</span>
+            <span class="pso-card-stat"><strong>5</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Vancouver_Community_College.html" class="pso-card"
+       data-name="vancouver community college"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="4">
+        <div class="pso-card-header">
+            <h3>Vancouver Community College</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>3</strong> sites</span>
+            <span class="pso-card-stat"><strong>3</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>4/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 40%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Vancouver_Island_Health_Authority.html" class="pso-card"
+       data-name="vancouver island health authority"
+       data-sector="Health Authority"
+       data-pattern="FACILITY_NETWORK"
+       data-wave="2"
+       data-complexity="7">
+        <div class="pso-card-header">
+            <h3>Vancouver Island Health Authority</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-health">Health Authority</span>
+            <span class="pattern-badge pattern-FACILITY_NETWORK">Facility Network</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>201</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>7/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-high" style="width: 70%"></div>
+            </div>
+        </div>
+    </a>
+    
+
+    <a href="pso/Vancouver_Island_University.html" class="pso-card"
+       data-name="vancouver island university"
+       data-sector="Post-Secondary"
+       data-pattern="CAMPUS_BASED"
+       data-wave="2"
+       data-complexity="5">
+        <div class="pso-card-header">
+            <h3>Vancouver Island University</h3>
+        </div>
+        <div class="pso-card-badges">
+            <span class="badge badge-postsec">Post-Secondary</span>
+            <span class="pattern-badge pattern-CAMPUS_BASED">Campus</span>
+        </div>
+        <div class="pso-card-stats">
+            <span class="pso-card-stat"><strong>68</strong> sites</span>
+            <span class="pso-card-stat"><strong>4</strong> levels</span>
+        </div>
+        <div class="complexity-bar">
+            <div class="complexity-bar-label">
+                <span>Complexity</span>
+                <span>5/10</span>
+            </div>
+            <div class="complexity-bar-track">
+                <div class="complexity-bar-fill complexity-medium" style="width: 50%"></div>
+            </div>
+        </div>
+    </a>
+    
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Generated on February 25, 2026 | BC Public Sector CGRT Migration Analysis</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
